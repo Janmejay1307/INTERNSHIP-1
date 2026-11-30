@@ -1,16 +1,42 @@
-# C and C++ Programming Practice
+# C and C++ Programming Practice 💻
 
-Hi, I'm Janmejay Rawat 👋
-BTech Information Technology Student | Indus University
+Welcome to my C and C++ programming repository!
 
-💻 Interested in Software Development and Artificial Intelligence.
+I'm Janmejay Rawat, a BTech Information Technology student at Indus University. This repository contains programs and coding exercises I've worked on while learning and practicing C and C++.
 
-🌱 Exploring C, C++, Python, Java and Web Development.
+## 📚 What's Inside?
 
-🚀 Learning by building projects and experimenting with new technologies.
+Some of the programs included in this repository explore:
 
-🎯 Working towards becoming a better software developer.
+- Basic C and C++ programming
+- Arithmetic operations
+- Area calculations using classes
+- Student marks and percentage calculations
+- Object-Oriented Programming concepts
 
-Connect with me
-- LinkedIn: My LinkedIn Profile
-- GitHub: My Repositories
+## 🛠️ Languages Used
+
+- C
+- C++
+
+## 🎯 Purpose
+
+The purpose of this repository is to document my programming practice, strengthen my fundamentals, and improve my problem-solving skills through coding.
+
+I'm continuously learning and adding to my programming knowledge.
+
+## 👨‍💻 About Me
+
+- BTech Information Technology Student
+- Interested in Software Development and Artificial Intelligence
+- Exploring different programming languages and technologies
+
+## 🔗 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/janmejay-rawat-338455373)
+- [GitHub](https://github.com/Janmejay1307)
+
+---
+
+⭐ Thanks for visiting my repository!
+
