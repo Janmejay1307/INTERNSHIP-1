@@ -1,4 +1,4 @@
-# INTERNSHIP-1 
+# C and C++ Programming Practice
 
 Hi, I'm Janmejay Rawat 👋
 BTech Information Technology Student | Indus University
